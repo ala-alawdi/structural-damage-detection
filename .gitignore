@@ -1,0 +1,14 @@
+# Large source data and trained artifacts
+*.zip
+*.pt
+*.pth
+data/
+datasets/
+checkpoints/
+
+# Local Python and notebook state
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
